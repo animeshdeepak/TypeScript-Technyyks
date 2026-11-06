@@ -30,3 +30,9 @@ in tsconfig.json file -> update to
 
 
 // Debugging
+
+// build in types
+    js -> number, string, boolean, null, undefined, object
+    ts -> any, unknown, never, enum, tupple
+
+
