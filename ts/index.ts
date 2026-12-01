@@ -1,8 +1,8 @@
-let a: string = "1";
-a = "hello";
+let a: number = 1;
+a = 10;
 
 function add1(a: number, b: number): number {
   return a + b; // type checking
 }
-
-console.log(add1(1, 2)); // 3
+const y = add1(1, a);
+console.log(y); // 3
